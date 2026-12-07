@@ -1,0 +1,49 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "IT"
+        }
+      ],
+      "destination": "/it",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(?!IT).*"
+        }
+      ],
+      "destination": "/en",
+      "permanent": false
+    },
+    {
+      "source": "/Ita",
+      "destination": "/it",
+      "permanent": true
+    },
+    {
+      "source": "/ita",
+      "destination": "/it",
+      "permanent": true
+    },
+    {
+      "source": "/Eng",
+      "destination": "/en",
+      "permanent": true
+    },
+    {
+      "source": "/eng",
+      "destination": "/en",
+      "permanent": true
+    }
+  ]
+}
